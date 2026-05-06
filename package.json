@@ -1,0 +1,20 @@
+{
+  "name": "interactive-sentiment-heatmap-anti",
+  "version": "1.0.0",
+  "description": "A real-time, high-performance interactive voting and visualization system built for live events.",
+  "main": "index.js",
+  "scripts": {
+    "install:all": "npm install && cd frontend && npm install --legacy-peer-deps && cd ../backend && npm install",
+    "dev": "node kill-port.js && concurrently \"cd frontend && npm run dev\" \"cd backend && npm run dev\"",
+    "build": "npm run build:all",
+    "build:all": "cd frontend && npm run build && cd ../backend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
